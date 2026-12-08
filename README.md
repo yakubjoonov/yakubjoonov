@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Aziz Yakubjanov 👋</h1>
 <p align="center">
-  <img src="./Kiberxavfsizlik_Raqamli%20Himoya%20Dunyosi.png" width="100%" />
+  <img src="./banner.png" width="100%" />
 </p>
 
 <h3 align="center">Cybersecurity Student | Aspiring Penetration Tester</h3>
